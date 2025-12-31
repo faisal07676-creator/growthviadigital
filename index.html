@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Growthvia Digital | Global-Standard Websites Built in India</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"/>
+
+<style>
+:root{
+--primary:#2563EB;
+--secondary:#7C3AED;
+--dark:#0F172A;
+--gray:#64748B;
+--light:#F8FAFC;
+--gradient:linear-gradient(135deg,#2563EB,#7C3AED);
+--radius:16px;
+--shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,sans-serif;
+color:var(--dark);
+background:#fff;
+line-height:1.6;
+}
+h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif}
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 24px;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;width:100%;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(10px);
+border-bottom:1px solid #e5e7eb;
+z-index:999;
+}
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+.logo{
+font-size:26px;
+font-weight:800;
+text-decoration:none;
+color:var(--dark);
+}
+.logo span{
+background:var(--gradient);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+nav a{
+margin-left:28px;
+text-decoration:none;
+font-weight:600;
+color:var(--dark);
+}
+nav a:hover{color:var(--primary)}
+
+/* HERO */
+.hero{
+padding:160px 0 120px;
+background:linear-gradient(135deg,#F8FAFF,#EEF2FF);
+}
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+.hero-badge{
+display:inline-block;
+padding:8px 18px;
+border-radius:50px;
+background:var(--gradient);
+color:#fff;
+font-size:14px;
+font-weight:600;
+margin-bottom:18px;
+}
+.hero h1{
+font-size:56px;
+line-height:1.1;
+margin-bottom:20px;
+}
+.hero p{
+font-size:20px;
+color:var(--gray);
+margin-bottom:36px;
+}
+.btn{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:16px 32px;
+border-radius:12px;
+font-weight:600;
+text-decoration:none;
+transition:.3s;
+}
+.btn-primary{
+background:var(--gradient);
+color:#fff;
+}
+.btn-outline{
+border:2px solid var(--primary);
+color:var(--primary);
+}
+.btn:hover{transform:translateY(-3px)}
+
+/* DASHBOARD MOCK */
+.dashboard{
+background:#0F172A;
+color:#fff;
+border-radius:24px;
+padding:28px;
+box-shadow:var(--shadow);
+}
+.dashboard h3{
+margin-bottom:20px;
+}
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+}
+.stat{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:14px;
+text-align:center;
+}
+.stat h4{font-size:32px}
+.stat span{font-size:13px;color:#cbd5f5}
+
+/* SECTIONS */
+section{padding:110px 0}
+.section-title{
+text-align:center;
+max-width:760px;
+margin:0 auto 70px;
+}
+.section-title h2{
+font-size:44px;
+margin-bottom:14px;
+}
+.section-title p{
+font-size:20px;
+color:var(--gray);
+}
+
+/* FEATURES */
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:32px;
+}
+.card{
+background:#fff;
+border-radius:var(--radius);
+padding:40px;
+box-shadow:var(--shadow);
+}
+.card i{
+font-size:34px;
+color:var(--primary);
+margin-bottom:18px;
+}
+
+/* PORTFOLIO */
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:32px;
+}
+.project{
+border-radius:20px;
+padding:36px;
+background:linear-gradient(135deg,#ffffff,#f8fafc);
+box-shadow:var(--shadow);
+}
+.project span{
+font-size:13px;
+color:var(--primary);
+font-weight:600;
+}
+.project h3{margin:10px 0}
+.project p{color:var(--gray)}
+
+/* CTA */
+.cta{
+background:var(--gradient);
+color:#fff;
+text-align:center;
+padding:100px 30px;
+border-radius:32px;
+}
+.cta h2{font-size:44px;margin-bottom:18px}
+.cta p{font-size:20px;margin-bottom:36px}
+
+/* FOOTER */
+footer{
+background:#020617;
+color:#cbd5e1;
+padding:80px 0 40px;
+}
+footer p{text-align:center;font-size:14px}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero-grid{grid-template-columns:1fr}
+.hero h1{font-size:44px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container header">
+<a class="logo" href="#">Growthvia<span>Digital</span></a>
+<nav>
+<a href="#">Home</a>
+<a href="#">Portfolio</a>
+<a href="#">Process</a>
+<a href="#">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<div class="hero-badge">Built in India • Designed for Global Markets</div>
+<h1>High-Converting Websites for <br/> Global Digital Businesses</h1>
+<p>
+We help Indian & Asian digital brands scale internationally with
+conversion-focused websites that meet US & global standards.
+</p>
+<a href="#" class="btn btn-primary">View Portfolio</a>
+<a href="#" class="btn btn-outline">Book Strategy Call</a>
+</div>
+
+<div class="dashboard">
+<h3>Performance Snapshot</h3>
+<div class="stats-grid">
+<div class="stat">
+<h4>+38%</h4>
+<span>Avg Conversion Lift</span>
+</div>
+<div class="stat">
+<h4>21+</h4>
+<span>Projects Delivered</span>
+</div>
+<div class="stat">
+<h4>7–10 Days</h4>
+<span>Delivery Time</span>
+</div>
+<div class="stat">
+<h4>Remote</h4>
+<span>Global Clients</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>What Makes Us Different</h2>
+<p>Indian execution power combined with international design & UX standards.</p>
+</div>
+
+<div class="features">
+<div class="card">
+<i class="fas fa-chart-line"></i>
+<h3>Conversion-First Design</h3>
+<p>Every page is structured to guide users toward action — inspired by high-performing US funnels.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-globe"></i>
+<h3>Global-Ready Websites</h3>
+<p>Multi-currency, fast loading, scalable layouts suitable for US, EU & Middle-East audiences.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-bolt"></i>
+<h3>Speed & Performance</h3>
+<p>Optimized for Core Web Vitals, SEO & mobile-first global traffic.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>Selected Indian Projects (Global-Standard)</h2>
+<p>Work executed for Indian brands with international growth vision.</p>
+</div>
+
+<div class="portfolio">
+<div class="project">
+<span>Digital Products</span>
+<h3>Online Course Platform</h3>
+<p>Redesigned sales page → improved checkout clarity → +41% conversions.</p>
+</div>
+
+<div class="project">
+<span>Health & Wellness</span>
+<h3>Supplement Brand Website</h3>
+<p>Premium branding + funnel optimization for global audiences.</p>
+</div>
+
+<div class="project">
+<span>Agency Website</span>
+<h3>Service-Based Business</h3>
+<p>High-ticket positioning inspired by US agency layouts.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="cta">
+<h2>Looking for a Reliable Global-Standard Partner?</h2>
+<p>
+If you’re targeting US or international customers,
+we’ll build a website that speaks their language — while being executed efficiently from India.
+</p>
+<a href="mailto:growthviadigital@proton.me" class="btn btn-dark">Contact Us</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>© 2024 Growthvia Digital • Built in India • Serving Global Clients</p>
+</div>
+</footer>
+
+</body>
+</html>
